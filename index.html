@@ -386,7 +386,7 @@ footer .fa-heart{color:var(--teal)}
     <input type="search" id="docsSearch" placeholder="Search docs…" autocomplete="off" aria-label="Search documentation">
     <kbd>docs</kbd>
   </label>
-  <span class="version">Dataset v1.1.0</span>
+  <span class="version">Dataset v1.2.0</span>
   <span class="status-pill"><span class="dot"></span>API live</span>
 </header>
 
@@ -434,7 +434,7 @@ footer .fa-heart{color:var(--teal)}
       </div>
       <div class="side-card">
         <h3>Make any AI speak Chakma</h3>
-        <p>Copy the full skill — all 378 entries embedded inside — paste it into ChatGPT, Claude or Gemini, and it speaks Chakma even without internet.</p>
+        <p>Copy the full skill — all 509 entries embedded inside — paste it into ChatGPT, Claude or Gemini, and it speaks Chakma even without internet.</p>
         <a class="btn solid small" href="#ai-skill">Get the AI Skill</a>
       </div>
     </nav>
@@ -456,7 +456,7 @@ footer .fa-heart{color:var(--teal)}
         <div class="hero3d" id="hero3d" role="img" aria-label="Rotating 3D wireframe of Chakma word nodes connected to the live database">
           <div class="h3d-fallback" id="hero3dFallback"><span>Mui no janong</span><span>·</span><span>hobor pang</span><span>·</span><span>odey</span></div>
           <span class="h3d-hint"><i class="fa-solid fa-rotate" aria-hidden="true"></i> move pointer to tilt</span>
-          <div class="h3d-label"><span class="chip"><b>378</b> entries</span><span class="chip">Supabase <b>live</b></span><span class="chip">realtime</span></div>
+          <div class="h3d-label"><span class="chip"><b>509</b> entries</span><span class="chip">Supabase <b>live</b></span><span class="chip">realtime</span></div>
         </div>
         <div class="endpoint">
           <span class="method">GET</span>
@@ -470,7 +470,7 @@ footer .fa-heart{color:var(--teal)}
           <button class="btn ghost big" id="openModal" type="button"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> How it works</button>
         </div>
         <div class="statgrid">
-          <div class="stat"><div class="v" id="statCount">378</div><div class="k">entries · dataset v1.1.0</div></div>
+          <div class="stat"><div class="v" id="statCount">509</div><div class="k">entries · dataset v1.2.0</div></div>
           <div class="stat"><div class="v">Public <span>read</span></div><div class="k">No sign-up, key included</div></div>
           <div class="stat"><div class="v">Realtime</div><div class="k">New entries stream live</div></div>
           <div class="stat"><div class="v">2 <span>backends</span></div><div class="k">Supabase + Firebase</div></div>
@@ -482,16 +482,16 @@ footer .fa-heart{color:var(--teal)}
           <span class="badge" id="liveBadge"><span class="dot"></span>Live API — checking…</span>
         </div>
         <div class="statusbar" role="status" id="statusBar">
-          <strong id="statusTitle">Dataset v1.1.0 — Claude corrections applied, 378 entries.</strong>
+          <strong id="statusTitle">Dataset v1.2.0 — Claude corrections applied, 509 entries.</strong>
           <span id="statusBody">Every entry now carries structured fields
-          (<code>id CK-0001…CK-0378, type, person, tense, polarity, variants, status, source, date, version</code>),
-          all 378 marked <code>confirmed</code> (Makson-taught), with lookup-first / exact-copy / unknown-bolna rules
+          (<code>id CK-0001…CK-0509, type, person, tense, polarity, variants, status, source, date, version</code>),
+          all 509 marked <code>confirmed</code> (Makson-taught), with lookup-first / exact-copy / unknown-bolna rules
           in the skill below. Claude's safe fixes are in — stray brackets removed, <code>Hindu = but</code> duplicate
           dropped, <code>Odey</code> / <code>sibo</code> split into separate entries, <code>Mui gom agong</code> (I am fine),
           <code>mui hiccho no gorongor</code> and <code>hobor</code> added; no Chakma spelling was changed and no form invented.
           6 variant groups still wait for Makson's confirmation. Verified 29 Dec 2026: Supabase and Firebase Firestore
-          (<code>chakma-language</code>, asia-south1) are both synced — all 378 v1.1.0 entries live in both databases.
-          The embedded full skill on this page is already v1.1.0 and complete offline. Publishable key
+          (<code>chakma-language</code>, asia-south1) are both synced — all 509 v1.2.0 entries live in both databases.
+          The embedded full skill on this page is already v1.2.0 and complete offline. Publishable key
           <code>sb_publishable_AbQei2var1HbAxVTT1lj-Q_SROjq_RR</code> is wired into the demo and every example.</span>
         </div>
       </div>
@@ -556,14 +556,14 @@ footer .fa-heart{color:var(--teal)}
 <section id="ai-skill">
         <p class="eyebrow">AI integration</p><h2>AI Skill — copy, paste, talk in Chakma</h2>
         <p class="sub">No code, no setup. Paste the skill into ChatGPT, Claude, Gemini or any AI
-        and it talks in Chakma using real speaker-taught entries — lookup first, exact copy, never inventing a form, and saying "This is not in the database yet" for unknown forms (Claude teaching, v1.1.0).
+        and it talks in Chakma using real speaker-taught entries — lookup first, exact copy, never inventing a form, and saying "This is not in the database yet" for unknown forms (Claude teaching, v1.2.0).
         <strong style="color:var(--ink)">Use the full skill:</strong> some AIs (ChatGPT included) cannot open
-        the live API, so the full version embeds all <strong style="color:var(--ink)">378 database entries</strong>
+        the live API, so the full version embeds all <strong style="color:var(--ink)">509 database entries</strong>
         inside the skill itself and works with no internet at all. The small API-only version is
         only for AIs that can open links / use tools — it is always up to date, but useless if
         the AI cannot reach the API.</p>
         <div class="skill-actions">
-          <button class="btn solid big" id="copySkill" type="button">Copy full skill (378 entries)</button>
+          <button class="btn solid big" id="copySkill" type="button">Copy full skill (509 entries)</button>
           <button class="btn big" id="dlSkill" type="button">Download full .md</button>
         </div>
         <div class="skill-actions" style="margin-top:-6px">
@@ -572,21 +572,21 @@ footer .fa-heart{color:var(--teal)}
         </div>
         <div class="skill-steps">
           <div class="skill-step"><div class="n">1</div>
-            <h3>Copy the full skill</h3><p>One tap copies the rules, the optional live-API section, and all 378 entries.</p></div>
+            <h3>Copy the full skill</h3><p>One tap copies the rules, the optional live-API section, and all 509 entries.</p></div>
           <div class="skill-step"><div class="n">2</div>
             <h3>Paste into any AI</h3><p>Paste it as your first message in ChatGPT, Claude or Gemini — or save it as a skill / custom instruction. No internet needed.</p></div>
           <div class="skill-step"><div class="n">3</div>
             <h3>Talk in Chakma</h3><p>Ask it anything. It answers from the embedded database, Chakma first with the English meaning in brackets, and admits what it does not know.</p></div>
         </div>
         <div class="codebox solo">
-          <div class="codehead"><span class="fname">chakma-language-skill-full.md — all 378 entries inside (scroll to preview)</span>
+          <div class="codehead"><span class="fname">chakma-language-skill-full.md — all 509 entries inside (scroll to preview)</span>
             <span class="acts"><button class="cbtn" id="copySkill2" type="button">Copy full</button></span></div>
           <pre id="skillPre" style="max-height:440px;overflow:auto">---
 name: chakma-language
 description: Speak Chakma using the live Chakma Language Database. Use when user speaks Chakma or asks for Chakma translation/conversation. Roman characters only, never invent forms.
 ---
 
-# Chakma Language Skill v1.1.0 — copy-paste for any AI
+# Chakma Language Skill v1.2.0 — copy-paste for any AI
 
 ## Rules (Claude teaching applied, Makson authority)
 - Roman Chakma only. English meanings only.
@@ -596,7 +596,7 @@ description: Speak Chakma using the live Chakma Language Database. Use when user
 - Unknown: say in English &quot;This is not in the database yet.&quot; Do not guess from Hindi/Bengali/Assamese. Closest entry only with its own meaning labelled.
 - Variants: accept variant spelling when reading, reply with one database spelling, list variants if asked.
 - Reply: Chakma, then English meaning in brackets.
-- Every database update = new version + backup snapshot. v1.1.0, 378 entries, 29 Dec 2026.
+- Every database update = new version + backup snapshot. v1.2.0, 509 entries, 29 Dec 2026.
 
 ## Live API (optional)
 Base: https://zbmvjdasxbtynwpxszil.supabase.co
@@ -982,17 +982,148 @@ GET {Base}/rest/v1/chakma_entries?select=chakma,english&amp;chakma=ilike.*WORD* 
 - CK-0375 | Tui hobor no pash = you do not know | confirmed
 - CK-0376 | Mui gom agong = I am fine | confirmed
 - CK-0377 | mui hiccho no gorongor = I am doing nothing | confirmed
-- CK-0378 | hobor = news | confirmed</pre>
+- CK-0509 | hobor = news | confirmed
+- CK-0379 | Tui baat heyocche nahi? = Did you eat rice or not? | confirmed
+- CK-0380 | Tui more hoyocche, mui hobor pang = You told me, I know | confirmed
+- CK-0381 | Mui tore hom, tui hobor no pash = I will tell you, you do not know | confirmed
+- CK-0382 | Ami hoda hor, tumi hoda hotte = We are talking, you all are talking | confirmed
+- CK-0383 | Iben judo, iben gom = This is different, this is good | confirmed
+- CK-0384 | Mui gum jangor doa sijibo = I am going to sleep, my baby | confirmed
+- CK-0385 | Tui ikke hi goror? = What are you doing now? | confirmed
+- CK-0386 | Mui baat hem, tae baat hebo = I will eat rice, he/she will eat rice | confirmed
+- CK-0387 | Tarai hoda hadon, ami hoda hor = They are talking, we are talking | confirmed
+- CK-0388 | Mui hoda hongor, tui hobor pash = I am talking, you know | confirmed
+- CK-0389 | Tae hoda har, ami hobor no pey = He/she is talking, we do not know | confirmed
+- CK-0390 | Mui baat heyong, tui baat no heyocche = I ate rice, you did not eat rice | confirmed
+- CK-0391 | Tumi hoda hotte nahi? = Are you all talking or not? | confirmed
+- CK-0392 | Mui tore hakke hom, ikku no hom = I will tell you later, I will not tell now | confirmed
+- CK-0393 | Iben gom, iben judo gom = This is good, this is differently good | confirmed
+- CK-0394 | Tarai baat hadon, mui baat hangor = They are eating rice, I am eating rice | confirmed
+- CK-0395 | Tui more hobe, mui hobor pang = You will tell me, I know | confirmed
+- CK-0396 | Ami gum jebong, tumi gum jeba = We will go to sleep, you all will go to sleep | confirmed
+- CK-0397 | Mui sijibo, tui poran = I am sijibo, you are poran | confirmed
+- CK-0398 | Mui hakke baat hem = I will eat rice later | confirmed
+- CK-0399 | Tui hakke more hobe nahi? = Will you tell me later? | confirmed
+- CK-0400 | Ami hobor no pey, tumi hobor poa = We do not know, you all know | confirmed
+- CK-0401 | Tae judo, mui judo = He/she is different, I am different | confirmed
+- CK-0402 | Mui ikku gum jangor, hakke hoda hom = I am going to sleep now, I will talk later | confirmed
+- CK-0403 | Tarai hoyond, ami hoye = They told, we told | confirmed
+- CK-0404 | Tui baat hebe, mui baat heyong = You will eat rice, I ate rice | confirmed
+- CK-0405 | Mui tore hoyong, tui hobor no pash = I told you, you do not know | confirmed
+- CK-0406 | Iben sijibo gom, iben poran gom = This sijibo is good, this poran is good | confirmed
+- CK-0407 | Ami hakke jebong, ikku hoda hor = We will go later, we are talking now | confirmed
+- CK-0408 | Mui ecche baat heyong = I ate rice today | confirmed
+- CK-0409 | Tui ikku hoda hor = You are talking now | confirmed
+- CK-0410 | Ami hakke hoda hobong = We will talk later | confirmed
+- CK-0411 | Tae more hoye = He/she told me | confirmed
+- CK-0412 | Mui hakke gum jem = I will go to sleep later | confirmed
+- CK-0413 | Tumi hobor poa, ami hobor no pey = You all know, we do not know | confirmed
+- CK-0414 | Tui ecche more hoyocche = You told me today | confirmed
+- CK-0415 | Mui ikku judo hoda hongor = I am talking differently now | confirmed
+- CK-0416 | Tae hakke baat hebo, mui hakke baat hem = He/she will eat rice later, I will eat rice later | confirmed
+- CK-0417 | Mui ecche gum jeyong = I went to sleep today | confirmed
+- CK-0418 | Tui ikku baat hor nahi? = Are you eating rice now? | confirmed
+- CK-0419 | Tarai hakke hoda hobak = They will talk later | confirmed
+- CK-0420 | Ami ecche baat heye = We ate rice today | confirmed
+- CK-0421 | Mui ikku hobor pang, tui hobor no pash = I know now, you do not know | confirmed
+- CK-0422 | Tumi hakke gum jeba = You all will go to sleep later | confirmed
+- CK-0423 | Tae ecche more hoye, mui hobor pang = He/she told me today, I know | confirmed
+- CK-0424 | Mui ikku sijibo loi hoda hongor = I am talking with sijibo now | confirmed
+- CK-0425 | Mui hakke tore judo hoda hom = I will tell you a different talk later | confirmed
+- CK-0426 | Ami ikku gom agong, tumi gom aga = We are well now, you all are well | confirmed
+- CK-0427 | Mui ecche tore hoyong = I told you today | confirmed
+- CK-0428 | Tui ikku gum jor nahi? = Are you going to sleep now? | confirmed
+- CK-0429 | Ami hakke baat hebong = We will eat rice later | confirmed
+- CK-0430 | Tarai ecche baat heyond = They ate rice today | confirmed
+- CK-0431 | Mui ikku poran loi hoda hongor = I am talking with poran now | confirmed
+- CK-0432 | Tae hakke more hobo = He/she will tell me later | confirmed
+- CK-0433 | Tumi ecche hoda hoyo = You all talked today | confirmed
+- CK-0434 | Mui ikku judo agong = I am different now | confirmed
+- CK-0435 | Mui hakke idu em = I will come here later | confirmed
+- CK-0436 | Ami ikku hoda hor, tarai hoda hadon = We are talking now, they are talking | confirmed
+- CK-0437 | Mui ikke tolloi hoda hongor = I am talking with you now | confirmed
+- CK-0438 | Tui hiya lajor? = Why are you shy? | confirmed
+- CK-0439 | Mile lajar, morod lajar = The girl is shy, the boy is shy | confirmed
+- CK-0440 | Ami hakke KFC hinibong = We will buy KFC later | confirmed
+- CK-0441 | Mui ecche baat heyong, ikke lajang = I ate rice today, now I am shy | confirmed
+- CK-0442 | Tae more hoye, mui hobor pang = He/she told me, I know | confirmed
+- CK-0443 | Mui hakke idu em, tolloi hoda hom = I will come here later, I will talk with you | confirmed
+- CK-0444 | Tarai lajand, ami lajittee = They are shy, we are shy | confirmed
+- CK-0445 | Ami KFC hinibatte jebongoi = We will go to buy KFC | confirmed
+- CK-0446 | Mui lajang = I am shy | confirmed
+- CK-0447 | Ami iridegoi = We left it | confirmed
+- CK-0448 | Tae he uyede? = So what up? | confirmed
+- CK-0449 | Mui murim = I will die | confirmed
+- CK-0450 | Tore loi bera nejem = I will take you around with me | confirmed
+- CK-0451 | Bari bes goros tui = You are doing too much | confirmed
+- CK-0452 | Mui bari bes gorongor = I am doing too much | confirmed
+- CK-0453 | Tui bari bes goror = You are doing too much | confirmed
+- CK-0454 | Tae bari bes gorer = He/She is doing too much | confirmed
+- CK-0455 | Ami bari bes goritte = We are doing too much | confirmed
+- CK-0456 | Tumi bari bes gorotte = You all are doing too much | confirmed
+- CK-0457 | Tarai bari bes gorodond = They are doing too much | confirmed
+- CK-0458 | Ami baat hebatte jette tara gorot = We are going to their house to eat | confirmed
+- CK-0459 | Tarai baat hebatte jadond tara gorot = They are going to their house to eat | confirmed
+- CK-0460 | Tui hitte lajor? = Why are you shy? | confirmed
+- CK-0461 | guro = small kid | confirmed
+- CK-0462 | mile so = girl child | confirmed
+- CK-0463 | mile saw = look girls | confirmed
+- CK-0464 | Tui mile so boa loi baat hebe nahi? = Will you eat rice with the girl child? | confirmed
+- CK-0465 | Guro boa bera jeye = The small kid went roaming | confirmed
+- CK-0466 | Mile so boa bera jebo = The girl child will go roaming | confirmed
+- CK-0467 | Idu ai, tore mui bera nejem = Come here, I will take you roaming | confirmed
+- CK-0468 | Ami idu agi = We are here | confirmed
+- CK-0469 | Mui idu agong = I am here | confirmed
+- CK-0470 | Tumi idu ago = You all are here | confirmed
+- CK-0471 | hubot = where | confirmed
+- CK-0472 | hudu = where | confirmed
+- CK-0473 | Jei gada = Let us go to bathe | confirmed
+- CK-0474 | Hoi tenga? = How much money? | confirmed
+- CK-0475 | balok durot = very far | confirmed
+- CK-0476 | balok durot age = it is very far | confirmed
+- CK-0477 | Tara gorand balok durot age = Their house is very far | confirmed
+- CK-0478 | hanjaba = near | confirmed
+- CK-0479 | KFC hanjaba gure age nahi? = Is KFC near here? | confirmed
+- CK-0480 | Balok durot noi, hanjaba gure age = Not very far, it is near here | confirmed
+- CK-0481 | Mui tore marim = I will beat you | confirmed
+- CK-0482 | Mui no marim tore = I will not beat you | confirmed
+- CK-0483 | Tuoi more maribe na no maribe = Will you beat me or not? | confirmed
+- CK-0484 | Tui more maribe nahi? = Will you beat me? | confirmed
+- CK-0485 | Ami mundirot siyong dibar jebong = We will go to the temple to give food | confirmed
+- CK-0486 | Ami mundirottund ecchedey = We came from the temple | confirmed
+- CK-0487 | Mui mundirottund ecchongay = I came from the temple | confirmed
+- CK-0488 | Tumi mundirottund ecchodey = You all came from the temple | confirmed
+- CK-0489 | Tarai mundirottund ecchondey = They came from the temple | confirmed
+- CK-0490 | mama = mummy/mom | confirmed
+- CK-0491 | Mama hoyede tore nejebar = Mom said to take you | confirmed
+- CK-0492 | Mama hoi tenga loi hinilo? = For how much money did mom buy? | confirmed
+- CK-0493 | Mama gada jebattey hoyede = Mom said let us go to bathe | confirmed
+- CK-0494 | Mui no arim = I will not | confirmed
+- CK-0495 | Mui no parim = I will not be able | confirmed
+- CK-0496 | Tumi no ariba no ariba? = Will you all or will you all not? | confirmed
+- CK-0497 | Jemboi, no ole mer hemboi mamattund = I will go, if not I will get beaten by mom | confirmed
+- CK-0498 | Guro boa jebogoi, no ole mer hebo mamattund = The small kid will go, if not he will get beaten by mom | confirmed
+- CK-0499 | Mui Chakma hoda sigonggor = I am learning Chakma | confirmed
+- CK-0500 | Tui more sige dosh = You teach me | confirmed
+- CK-0501 | judo = different, other | confirmed
+- CK-0502 | tolloi = with you | confirmed
+- CK-0503 | molloi = with me | confirmed
+- CK-0504 | mile = girl | confirmed
+- CK-0505 | morod = boy | confirmed
+- CK-0506 | laja = shy | confirmed
+- CK-0507 | Ami hobor no pey = We do not know | confirmed
+- CK-0508 | Tumi hobor poa = You all know | confirmed
+- CK-0509 | Mui tore hakke hom = I will tell you later | confirmed
         </div>
         <div style="height:14px"></div>
         <div class="codebox solo">
           <div class="codehead"><span class="fname">chakma-language-skill-api-only.md — small, needs API access</span>
             <span class="acts"><button class="cbtn" id="copySkillApi2" type="button">Copy API-only</button></span></div>
-          <pre id="skillPreApi" style="white-space:pre-wrap;word-break:break-word"># Chakma Language Skill v1.1.0 — API-only version (small)
+          <pre id="skillPreApi" style="white-space:pre-wrap;word-break:break-word"># Chakma Language Skill v1.2.0 — API-only version (small)
 For AIs that CAN open links / use tools. This small version contains
 no database — it reads the live Chakma Language Database API instead.
 If you CANNOT access the API, do not guess: tell the user to use the
-FULL skill instead, which has all 378 entries embedded inside it.
+FULL skill instead, which has all 509 entries embedded inside it.
 
 ## Rules (Claude teaching applied, Makson authority)
 - Roman Chakma only. English meanings only.
@@ -1008,7 +1139,7 @@ FULL skill instead, which has all 378 entries embedded inside it.
 - Variants: accept variant spelling when reading, reply with one
   database spelling, list variants if asked.
 - Reply: Chakma, then English meaning in brackets.
-- Dataset v1.1.0, 378 entries, 29 Dec 2026. Every update = new
+- Dataset v1.2.0, 509 entries, 29 Dec 2026. Every update = new
   version + backup snapshot.
 
 ## Live API
@@ -1115,7 +1246,7 @@ English meaning in brackets, never guess.</pre>
         <code style="font-family:ui-monospace,monospace">chakma_lessons</code>, with public-read rules and
         <code style="font-family:ui-monospace,monospace">onSnapshot</code> for realtime, rules published
         (public read, authenticated write). Synced: Firestore holds the full
-        378-entry v1.1.0 dataset, and Supabase is synced to the same 378 entries — verified 29 Dec 2026. Full code is in the <b>Firebase</b> tab above; the web app config is not
+        509-entry v1.2.0 dataset, and Supabase is synced to the same 509 entries — verified 29 Dec 2026. Full code is in the <b>Firebase</b> tab above; the web app config is not
         created yet, so <code style="font-family:ui-monospace,monospace">apiKey</code> stays a placeholder until then.</p>
         <div class="grid2">
           <div class="card">
@@ -1163,7 +1294,7 @@ service cloud.firestore {
       </section>
 <section id="schema">
         <p class="eyebrow">Reference</p><h2>Schema</h2>
-        <p class="sub">Table <code style="font-family:ui-monospace,monospace">public.chakma_entries</code> — dataset v1.1.0 has 378 entries (Supabase and Firebase both synced to 378, verified 29 Dec 2026),
+        <p class="sub">Table <code style="font-family:ui-monospace,monospace">public.chakma_entries</code> — dataset v1.2.0 has 509 entries (Supabase and Firebase both synced to 509, verified 29 Dec 2026),
         trigram indexes on both languages so contains-search stays fast as it grows.</p>
         <div class="tblwrap"><table>
           <thead><tr><th>Column</th><th>Type</th><th>Meaning</th></tr></thead>
@@ -1179,7 +1310,7 @@ service cloud.firestore {
             <tr><td><code>source</code></td><td>text</td><td>Where the form came from, e.g. <code>makson-taught</code></td></tr>
             <tr><td><code>verified</code></td><td>boolean</td><td>Confirmed by a Chakma speaker/editor</td></tr>
             <tr><td><code>created_at</code> / <code>updated_at</code></td><td>timestamptz</td><td>Row timestamps</td></tr>
-            <tr><td><code>entry_id</code> (v1.1.0 dataset)</td><td>text</td><td>Stable id <code>CK-0001</code>…<code>CK-0378</code> in the structured dataset &amp; skill</td></tr>
+            <tr><td><code>entry_id</code> (v1.2.0 dataset)</td><td>text</td><td>Stable id <code>CK-0001</code>…<code>CK-0509</code> in the structured dataset &amp; skill</td></tr>
             <tr><td><code>type</code> / <code>person</code> / <code>tense</code> / <code>polarity</code></td><td>text</td><td>Structured grammar fields — person/tense only where the taught form proves it, otherwise <code>unknown</code></td></tr>
             <tr><td><code>variants</code> / <code>status</code> / <code>version</code></td><td>array / text</td><td>Variant spellings, <code>confirmed</code> vs unconfirmed, dataset version (<code>1.1.0</code>)</td></tr>
           </tbody>
@@ -1220,7 +1351,7 @@ service cloud.firestore {
       </nav>
 <footer>
         MAXNEX Studio Developers · Chakma Language API · Supabase <span style="font-family:ui-monospace,monospace">zbmvjdasxbtynwpxszil</span>
-        (Mumbai region, dataset v1.1.0 · 378 entries, synced) + Firebase chakma-language (asia-south1, 378 entries, synced) · Public read, editor-only write.
+        (Mumbai region, dataset v1.2.0 · 509 entries, synced) + Firebase chakma-language (asia-south1, 509 entries, synced) · Public read, editor-only write.
         Forms are speaker-taught and marked <span style="font-family:ui-monospace,monospace">verified</span> when confirmed —
         if you spot an error, it is fixed once in the database and every app using it updates live.<br>Icons: Font Awesome Free (CC BY 4.0) · Animation: Motion · UI transitions: Transitions.dev · 3D: PixiJS
       </footer>
@@ -1324,7 +1455,7 @@ function runSearch() {
           $('demoMeta').innerHTML = '<span class="bad">HTTP ' + res.status + '</span> · ' + ms + ' ms · ' + esc(msg);
           if (data && data.code === '42501') {
             setStatus(false, 'Almost there — one admin SQL step left.',
-              'The key works and the dataset is v1.1.0 (378 entries), but Postgres has not granted the ' +
+              'The key works and the dataset is v1.2.0 (509 entries), but Postgres has not granted the ' +
               '<code>anon</code> role read access yet (<code>permission denied for table chakma_entries</code>). ' +
               'Project admin: run this once in the Supabase SQL Editor, then reload — demo, examples and realtime all start working with no code change.' +
               '<span style="display:block;margin-top:10px"><code>' + esc(GRANT_SQL) + '</code></span>');
@@ -1590,7 +1721,7 @@ curl "https://zbmvjdasxbtynwpxszil.supabase.co/rest/v1/chakma_grammar?select=*&o
 # [{"chakma":"Mui no janong","english":"I do not know"}, ...]
 # Writes need a signed-in editor account; this key can only read.`},
 
-firebase: { file: 'chakma-firebase.js', note: 'Firebase project chakma-language is live and synced (Firestore asia-south1, full 378-entry v1.1.0 dataset, verified 29 Dec 2026). Web config not created yet, so apiKey is a placeholder. npm install firebase',
+firebase: { file: 'chakma-firebase.js', note: 'Firebase project chakma-language is live and synced (Firestore asia-south1, full 509-entry v1.2.0 dataset, verified 29 Dec 2026). Web config not created yet, so apiKey is a placeholder. npm install firebase',
 code: `// Chakma database — Firebase Firestore
 // npm install firebase
 import { initializeApp } from 'firebase/app';
@@ -1602,7 +1733,7 @@ import {
 // Project chakma-language is live (Firestore, asia-south1).
 // Web app config is not created yet: fill apiKey/appId from
 // Firebase Console > Project settings > Your apps > Web.
-// Note: Firestore is synced — all 378 entries are live in
+// Note: Firestore is synced — all 509 entries are live in
 // both Firebase and Supabase (verified 29 Dec 2026).
 const firebaseConfig = {
   apiKey: 'YOUR_FIREBASE_API_KEY',
@@ -1854,7 +1985,7 @@ document.getElementById('dlSkill').addEventListener('click', function () {
 <div class="t-modal-back" id="modalBack" aria-hidden="true">
   <div class="t-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <h3 id="modalTitle"><i class="fa-solid fa-diagram-project" aria-hidden="true" style="color:var(--teal)"></i> How the Chakma API works</h3>
-    <p>Speaker-taught Chakma entries (dataset v1.1.0, 378 entries) live in Supabase Postgres (<code>chakma_entries</code>) with public read access and realtime streaming, plus a Firebase Firestore project for Firebase stacks.</p>
+    <p>Speaker-taught Chakma entries (dataset v1.2.0, 509 entries) live in Supabase Postgres (<code>chakma_entries</code>) with public read access and realtime streaming, plus a Firebase Firestore project for Firebase stacks.</p>
     <p>Copy any example on this page — the project URL and publishable key are already inside — or paste the full AI Skill into ChatGPT, Claude or Gemini and talk in Chakma with no code at all.</p>
     <div class="mrow">
       <a class="btn solid" href="#quickstart" id="modalGo">Open quickstart</a>
@@ -1954,7 +2085,7 @@ document.getElementById('dlSkill').addEventListener('click', function () {
       {opacity:[0,1],y:[14,0]},{duration:.55,delay:M.stagger?M.stagger(.07):0,ease:'easeOut'});
     var stat=document.getElementById('statCount');
     if(stat){ var obj={v:0};
-      M.animate(obj,{v:378},{duration:1.1,ease:'easeOut',onUpdate:function(){stat.textContent=Math.round(obj.v);}});
+      M.animate(obj,{v:509},{duration:1.1,ease:'easeOut',onUpdate:function(){stat.textContent=Math.round(obj.v);}});
     }
     if(M.inView){
       document.querySelectorAll('main section').forEach(function(sec){
